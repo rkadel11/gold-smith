@@ -1,73 +1,79 @@
 {
   "date": "2026-12-10",
-  "last_updated": "2026-12-10T01:39:56.957746+04:00",
+  "last_updated": "2026-12-10T14:46:24.214879+04:00",
   "gold": {
     "kheeljtimes_gms_24k": {
       "high": 463.0,
-      "last_seen": "2026-12-10T01:39:56.957746+04:00"
+      "last_seen": "2026-12-10T14:46:24.214879+04:00"
     },
     "kheeljtimes_gms_18k": {
       "high": 352.25,
-      "last_seen": "2026-12-10T01:39:56.957746+04:00"
+      "last_seen": "2026-12-10T14:46:24.214879+04:00"
     },
     "kitco_oz": {
       "high": 14089.54625,
-      "last_seen": "2026-12-10T01:39:56.957746+04:00"
+      "last_seen": "2026-12-10T14:46:24.214879+04:00"
     },
     "kitco_gms_24k": {
       "high": 452.9894307507127,
-      "last_seen": "2026-12-10T01:39:56.957746+04:00"
+      "last_seen": "2026-12-10T14:46:24.214879+04:00"
     }
   },
   "silver": {
     "kheeljtimes_kg": {
       "high": 6615.0,
-      "last_seen": "2026-12-10T01:39:56.957746+04:00"
+      "last_seen": "2026-12-10T14:46:24.214879+04:00"
     },
     "kitco_kg": {
       "high": 5550.994945362507,
-      "last_seen": "2026-12-10T01:39:56.957746+04:00"
+      "last_seen": "2026-12-10T14:46:24.214879+04:00"
     }
   },
   "readings": {
     "morning": {
-      "time": "2026-12-10T01:39:56.957746+04:00",
+      "time": "2026-12-10T14:46:24.214879+04:00",
       "gold": {
-        "kheeljtimes_gms_24k": 463.0,
-        "kheeljtimes_gms_18k": 352.25,
+        "kheeljtimes_gms_24k": 457.5,
+        "kheeljtimes_gms_18k": 348.25,
         "kitco_oz": 14089.54625,
         "kitco_gms_24k": 452.9894307507127
       },
       "silver": {
-        "kheeljtimes_kg": 6615.0,
+        "kheeljtimes_kg": 6565.0,
         "kitco_kg": 5550.994945362507
       }
     },
     "afternoon": {
-      "time": "2026-12-10T01:39:56.957746+04:00",
-      "gold": {},
+      "time": "2026-12-10T14:46:24.214879+04:00",
+      "gold": {
+        "kheeljtimes_gms_24k": 453.5,
+        "kheeljtimes_gms_18k": 345.25,
+        "kitco_oz": 13850.83375,
+        "kitco_gms_24k": 445.3146456604491
+      },
       "silver": {
-        "kheeljtimes_kg": 6615.0
+        "kheeljtimes_kg": 6565.0,
+        "kitco_kg": 5360.187980656876
       }
     },
     "evening": {
-      "time": "2026-12-10T01:39:56.957746+04:00",
+      "time": "2026-12-10T14:46:24.214879+04:00",
       "gold": {},
       "silver": {
-        "kheeljtimes_kg": 6615.0
+        "kheeljtimes_kg": 6565.0
       }
     }
   },
   "kitco_open_close": {
     "opening": {
       "slot": "morning",
-      "time": "2026-12-10T01:39:56.957746+04:00",
+      "time": "2026-12-10T14:46:24.214879+04:00",
       "kitco_oz": 14089.54625,
       "kitco_gms_24k": 452.9894307507127
     },
     "closing": {
       "slot": "evening",
-      "time": "2026-12-10T01:39:56.957746+04:00",
+      "time": "2026-12-10T14:46:24.214879+04:00",
       "kitco_oz": null,
       "kitco_gms_24k": null
     }
