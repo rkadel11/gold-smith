@@ -445,3 +445,4 @@
 {"time": "2026-12-14T14:11:57.123984+04:00", "slot": "afternoon", "kt_24k": 445.0, "kt_18k": 338.75, "gulfnews_24k": 445.0, "gulfnews_18k": 338.75, "dubaicityofgold_24k": null, "dubaicityofgold_18k": null}
 {"time": "2026-12-15T11:55:35.219391+04:00", "slot": "morning", "kt_24k": 446.25, "kt_18k": 339.75, "gulfnews_24k": 446.25, "gulfnews_18k": 339.75, "dubaicityofgold_24k": null, "dubaicityofgold_18k": null}
 {"time": "2026-12-16T07:55:23.687461+04:00", "slot": "morning", "kt_24k": null, "kt_18k": null, "gulfnews_24k": 442.5, "gulfnews_18k": 336.75, "dubaicityofgold_24k": null, "dubaicityofgold_18k": null}
+{"time": "2026-12-16T19:36:59.225544+04:00", "slot": "evening", "kt_24k": 439.0, "kt_18k": 334.0, "gulfnews_24k": 439.0, "gulfnews_18k": 334.0, "dubaicityofgold_24k": null, "dubaicityofgold_18k": null}
